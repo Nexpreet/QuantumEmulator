@@ -52,12 +52,21 @@ build cmake_object_order_depends_target_QuantumEmulator: phony || .
 build CMakeFiles/QuantumEmulator.dir/src/main.c.obj: C_COMPILER__QuantumEmulator_unscanned_Debug E$:/QuantumEmulator/src/main.c || cmake_object_order_depends_target_QuantumEmulator
   DEP_FILE = CMakeFiles\QuantumEmulator.dir\src\main.c.obj.d
   FLAGS = -g -std=gnu11 -fdiagnostics-color=always
+  INCLUDES = -IE:/QuantumEmulator/include
   OBJECT_DIR = CMakeFiles\QuantumEmulator.dir
   OBJECT_FILE_DIR = CMakeFiles\QuantumEmulator.dir\src
 
 build CMakeFiles/QuantumEmulator.dir/src/complex.c.obj: C_COMPILER__QuantumEmulator_unscanned_Debug E$:/QuantumEmulator/src/complex.c || cmake_object_order_depends_target_QuantumEmulator
   DEP_FILE = CMakeFiles\QuantumEmulator.dir\src\complex.c.obj.d
   FLAGS = -g -std=gnu11 -fdiagnostics-color=always
+  INCLUDES = -IE:/QuantumEmulator/include
+  OBJECT_DIR = CMakeFiles\QuantumEmulator.dir
+  OBJECT_FILE_DIR = CMakeFiles\QuantumEmulator.dir\src
+
+build CMakeFiles/QuantumEmulator.dir/src/quantum.c.obj: C_COMPILER__QuantumEmulator_unscanned_Debug E$:/QuantumEmulator/src/quantum.c || cmake_object_order_depends_target_QuantumEmulator
+  DEP_FILE = CMakeFiles\QuantumEmulator.dir\src\quantum.c.obj.d
+  FLAGS = -g -std=gnu11 -fdiagnostics-color=always
+  INCLUDES = -IE:/QuantumEmulator/include
   OBJECT_DIR = CMakeFiles\QuantumEmulator.dir
   OBJECT_FILE_DIR = CMakeFiles\QuantumEmulator.dir\src
 
@@ -69,7 +78,7 @@ build CMakeFiles/QuantumEmulator.dir/src/complex.c.obj: C_COMPILER__QuantumEmula
 #############################################
 # Link the executable QuantumEmulator.exe
 
-build QuantumEmulator.exe: C_EXECUTABLE_LINKER__QuantumEmulator_Debug CMakeFiles/QuantumEmulator.dir/src/main.c.obj CMakeFiles/QuantumEmulator.dir/src/complex.c.obj
+build QuantumEmulator.exe: C_EXECUTABLE_LINKER__QuantumEmulator_Debug CMakeFiles/QuantumEmulator.dir/src/main.c.obj CMakeFiles/QuantumEmulator.dir/src/complex.c.obj CMakeFiles/QuantumEmulator.dir/src/quantum.c.obj
   FLAGS = -g
   LINK_LIBRARIES = -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32
   OBJECT_DIR = CMakeFiles\QuantumEmulator.dir
@@ -78,6 +87,54 @@ build QuantumEmulator.exe: C_EXECUTABLE_LINKER__QuantumEmulator_Debug CMakeFiles
   TARGET_FILE = QuantumEmulator.exe
   TARGET_IMPLIB = libQuantumEmulator.dll.a
   TARGET_PDB = QuantumEmulator.exe.dbg
+
+# =============================================================================
+# Object build statements for EXECUTABLE target Test
+
+
+#############################################
+# Order-only phony target for Test
+
+build cmake_object_order_depends_target_Test: phony || .
+
+build CMakeFiles/Test.dir/tests/test1.c.obj: C_COMPILER__Test_unscanned_Debug E$:/QuantumEmulator/tests/test1.c || cmake_object_order_depends_target_Test
+  DEP_FILE = CMakeFiles\Test.dir\tests\test1.c.obj.d
+  FLAGS = -g -std=gnu11 -fdiagnostics-color=always
+  INCLUDES = -IE:/QuantumEmulator/include
+  OBJECT_DIR = CMakeFiles\Test.dir
+  OBJECT_FILE_DIR = CMakeFiles\Test.dir\tests
+
+build CMakeFiles/Test.dir/src/quantum.c.obj: C_COMPILER__Test_unscanned_Debug E$:/QuantumEmulator/src/quantum.c || cmake_object_order_depends_target_Test
+  DEP_FILE = CMakeFiles\Test.dir\src\quantum.c.obj.d
+  FLAGS = -g -std=gnu11 -fdiagnostics-color=always
+  INCLUDES = -IE:/QuantumEmulator/include
+  OBJECT_DIR = CMakeFiles\Test.dir
+  OBJECT_FILE_DIR = CMakeFiles\Test.dir\src
+
+build CMakeFiles/Test.dir/src/complex.c.obj: C_COMPILER__Test_unscanned_Debug E$:/QuantumEmulator/src/complex.c || cmake_object_order_depends_target_Test
+  DEP_FILE = CMakeFiles\Test.dir\src\complex.c.obj.d
+  FLAGS = -g -std=gnu11 -fdiagnostics-color=always
+  INCLUDES = -IE:/QuantumEmulator/include
+  OBJECT_DIR = CMakeFiles\Test.dir
+  OBJECT_FILE_DIR = CMakeFiles\Test.dir\src
+
+
+# =============================================================================
+# Link build statements for EXECUTABLE target Test
+
+
+#############################################
+# Link the executable Test.exe
+
+build Test.exe: C_EXECUTABLE_LINKER__Test_Debug CMakeFiles/Test.dir/tests/test1.c.obj CMakeFiles/Test.dir/src/quantum.c.obj CMakeFiles/Test.dir/src/complex.c.obj
+  FLAGS = -g
+  LINK_LIBRARIES = -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32
+  OBJECT_DIR = CMakeFiles\Test.dir
+  POST_BUILD = cd .
+  PRE_LINK = cd .
+  TARGET_FILE = Test.exe
+  TARGET_IMPLIB = libTest.dll.a
+  TARGET_PDB = Test.exe.dbg
 
 
 #############################################
@@ -107,6 +164,8 @@ build rebuild_cache: phony CMakeFiles/rebuild_cache.util
 
 build QuantumEmulator: phony QuantumEmulator.exe
 
+build Test: phony Test.exe
+
 # =============================================================================
 # Folder targets.
 
@@ -115,7 +174,7 @@ build QuantumEmulator: phony QuantumEmulator.exe
 #############################################
 # Folder: E:/QuantumEmulator/cmake-build-debug
 
-build all: phony QuantumEmulator.exe
+build all: phony QuantumEmulator.exe Test.exe
 
 # =============================================================================
 # Built-in targets
